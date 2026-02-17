@@ -1,0 +1,17 @@
+LOC,Complexity,NumMethods,CodeChurn,DeveloperExp,ModuleType,Defective
+120,15,8,25,5,Core,Yes
+85,10,5,10,3,UI,No
+200,22,10,40,6,Core,Yes
+60,5,3,5,2,Utils,No
+150,18,7,30,4,Core,Yes
+45,6,2,3,1,Test,No
+90,12,5,15,3,Utils,No
+250,28,12,50,7,Core,Yes
+110,14,6,20,4,UI,No
+70,8,4,8,2,Test,No
+180,20,9,35,5,Core,Yes
+130,16,8,22,4,UI,No
+300,32,15,60,8,Core,Yes
+95,11,6,12,3,Utils,No
+210,24,11,42,6,Core,Yes
+65,7,3,6,2,Test,No
